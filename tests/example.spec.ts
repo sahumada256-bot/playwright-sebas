@@ -16,7 +16,7 @@ test('test_sebas', async ({ page }) => {
   await page.locator('[data-test="username"]').click();
   await page.locator('[data-test="username"]').fill('');
   await page.locator('[data-test="username"]').press('CapsLock');
-  await page.waitForTimeout(3000);
+  await page.waitForTimeout(4000);
   await page.locator('[data-test="username"]').fill('S');
   await page.locator('[data-test="username"]').press('CapsLock');
   await page.locator('[data-test="username"]').fill('');
